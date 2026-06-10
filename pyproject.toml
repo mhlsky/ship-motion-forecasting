@@ -1,0 +1,26 @@
+[project]
+name = "ship-motion-forecasting"
+version = "0.1.0"
+description = "Public ship motion forecasting codebase with CCG-xLSTM, VMD supervision, and physics-aware losses."
+readme = "README.md"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "matplotlib>=3.9",
+    "numpy==1.26.4",
+    "PyYAML>=6.0",
+    "scikit-learn>=1.5",
+    "torch>=2.3",
+    "tqdm>=4.66",
+    "vmdpy>=0.2",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["ship_motion*"]

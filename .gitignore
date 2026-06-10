@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.python-version
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data and outputs
+data/
+outputs/
+checkpoints/
+artifacts/
+tmp/
+temp/
+
+# Result artifacts regenerated locally
+results/**/logs/
+results/**/outputs/
+results/**/checkpoints/
+results/**/predictions/
+results/**/plots/
+
+# Model files
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# LaTeX / paper build leftovers
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+
+# Large caches
+cache/
+**/cache/
